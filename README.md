@@ -2,6 +2,18 @@
 
 Team: **Sylas Qi** (solo). Track: **Exposure**.
 
+**Result first:** four stages, each a complete service containing the
+previous one (1,755 → 4,875 lines), built by three agent seats —
+planner, builder, checker — handing work to each other in a BAND room
+with no human writing code between stages. The checker seat caught the
+factory's own bad work twice (a stage-1 probe going 463/470 → 470/470,
+and a stage-4 latency miss found and fixed before submission). Stage 4
+boots and serves `/health` 200 and a dashboard with no external hosts.
+Python 3.12 standard library only. Total spend: **$0**. Every handoff
+is on record in `room.json`, unedited. One honest disclosure: no BAND
+Desktop seat ran this — the seats ran as remote agents; see
+`FACTORY.md` for the full disclosure.
+
 This repository contains a four-stage service, built stage by stage
 (1 → 2 → 3 → 4), where each stage folder is a complete, self-contained
 service that extends the previous stage. Every stage is Python 3.12
